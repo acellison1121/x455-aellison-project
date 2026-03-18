@@ -1,0 +1,145 @@
+html {
+    background-color: #EFEBE5;
+    padding: 0;
+    max-width: 1066px;
+    }
+
+div.bg {
+    height: 100vh;
+    width: 100vw;
+    background-color:#3C4032
+    }
+
+@font-face {
+    font-family: 'Questa';
+    src: url('https://use.typekit.net/khh3gmb.css') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    }
+
+@font-face {
+    font-family: 'Aesthet Nova';
+    src: url('https://use.typekit.net/khh3gmb.css') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    }
+body {
+  font-family: 'Questa', serif;
+  font-size: 16px;
+  color: #EFEBE5;
+  background-color: #3C4032; /* this is creating a weird green block in the footer--WHY?*/
+  margin: 0;
+  padding: 0;
+}
+
+ /* --- Hero section --- */
+    .hero {
+    height: 100vh;
+    width: 100vw;
+      background-image: url(images/pickles-bg-desat.png);
+      background-size: cover;
+      background-position: center, center;
+      background-repeat: no-repeat;
+      min-height: 480px;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-text {
+      min-width: 800px;
+      margin: 10vh 0 0 40vw;
+      padding: 0px;
+      width: 100%;
+    }
+
+    .hero-text h1 {
+      font-size: 84px;
+      color: #EFEBE5;
+      max-width: 80%;
+      line-height: 1.2;
+      margin: 0;
+    }
+/* --- Navigation --- */
+nav {
+  background-color: #EFEBE5;
+  padding: 24px 0 150px; 
+}
+
+.logo { position: 20px 0 0 20px;
+        max-width: 400px;
+        height: auto;
+        max-height: 120px;
+        min-width: 40lvw;
+        min-height: 20px;
+       padding: 20px 20px 5px 20px;
+        align: left;
+    }
+ 
+nav a {
+font-family: "aesthet-nova", sans-serif;
+font-weight: 400;
+font-style: normal;
+  color: #4C5745;
+  text-decoration: none;
+  font-size: 15px;
+  padding: 10px;
+  position: relative;
+  text-align: left;
+}
+ 
+nav a:hover {
+  color: #8B9881;
+}
+.container{
+    display: flex;
+    justify-content: left;
+    align-items: top;
+    flex-wrap: wrap;
+        padding: 5px;
+    background-color: #EFEBE5;
+}
+
+ .container1 {
+        display: flex;
+        justify-content: left;
+        align-items: top;
+        padding: 5px;
+        flex-wrap: wrap;
+        }
+.container2 {
+    display: flex;
+    justify-content: left;
+    height: 10vh;
+    padding-top: 20px;
+    padding-left: 5px;
+    padding-right: 5px;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    align-content: space-evenly;
+    column-gap: min(5vw, 10px);
+    row-gap: min(10vh, 10px);
+    }
+.container3 {
+    display: flex;
+    padding-top: 20px;
+    padding-left: 5px;
+    padding-right: 5px;
+    flex-wrap: nowrap;
+    align-content: space-evenly;
+    column-gap: min(5vw, 5px);
+    row-gap: min(10vh, 5px);
+    }
+.icon{
+    min-height: 5px;
+    max-height: 20px;
+}
+
+/* --- Footer --- */
+footer {
+  background-color: #EFEBE5;
+  color: #4C5745;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 14px;
+}
