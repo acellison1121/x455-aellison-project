@@ -4,55 +4,125 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alex-Made-Pickles</title>
-     <link rel="stylesheet" href="w3.css">
+    <link rel="stylesheet" href="w3.css">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://use.typekit.net/khh3gmb.css">
-<style>
-  
-</style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+     
+
+    </style>
 </head>
 <body>
+
 <!-- Navigation -->
- 
-  <nav>
+<script>
+function myFunction() {
+  var x = document.getElementById("navDemo");
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else {
+    x.className = x.className.replace(" w3-show", "");
+  }
+}
+</script>
+<!-- Navbar -->
+<div class="w3-top">
+  <div class="w3-bar w3-card" style="background-color: #EFEBE5">
+    <a class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right" href="javascript:void(0)" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
+    <a href="#" class="w3-bar-item w3-button w3-padding-large">
+        <img src="images/svg_logo brown-OL.svg" alt="logo" class="logo">
+    </a>
+    <a href="#our-products" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Our Products</a>
+    <a href="#about" class="w3-bar-item w3-button w3-padding-large w3-hide-small">About</a>
+    <a href="#pickle-recipes" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Pickle Recipes</a>
+    <a href="#pickling-peppers" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Pickling Peppers</a>
+    <a href="#shop" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Shop</a>
+    <!-- Cart and Search Icons -->
+    <a href="#" class="icon w3-bar-item w3-button w3-padding-large w3-hide-small w3-right">
+        <img src="images/cart.svg" alt="Cart" class="icon">
+    </a>
 
-<div class="w3-top container">
-    <div class=container1><!-- Logo-->
-        <img src="/images/svg_logo brown-OL.svg" alt="Logo" class="logo"> 
-    </div> 
-    <div class="container2"> <!-- Navigation links -->
-        <a class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right" 
-        href="javascript:void(0)" onclick="myFunction()" title="Toggle Navigation Menu">
-        <i class="fa fa-bars"></i></a>
-        <a href="#Our-Products" class="nav a">Our Products</a>
-        <a href="#About" class="nav a">About</a>
-        <a href="#Pickle-Recipes" class="nav a">Pickle Recipes</a>
-        <a href="#Pickling-Peppers" class="nav a">Pickling Peppers</a>
-    </div>
-    <div class="container3">
-    <img src="images/search-icon.svg" alt="search" class="icon">
-    <img src="images/cart-icon.svg" alt="cart" class="icon">
-    </div>
+    
+    <a href="#" class="w3-bar-item w3-button w3-padding-large w3-hide-small w3-right">
+    <svg width="20" height="20" viewBox="0 0 71.09 70.66" xmlns="http://www.w3.org/2000/svg">
+        <path fill="#574739" d="M1.23,63.98L35.21,31.72c2.5-2.27,6,1.21,3.72,3.72,0,0-32.25,33.99-32.25,33.99-3.69,3.68-9.14-1.75-5.46-5.46h0Z"/>
+        <circle fill="#efebe5" stroke="#574739" stroke-width="2" cx="46.67" cy="24.42" r="23.42"/>
+        <circle fill="none" stroke="#574739" cx="46.67" cy="24.42" r="19.8"/>
+    </svg>
+</a>
+    
+  </div>
 </div>
-  </nav>
+</div>
 
- <!-- Hero section -->
+<!-- Navbar on small screens (remove the onclick attribute if you want the navbar to always show on top of the content when clicking on the links) -->
+<div id="navDemo" class="w3-bar-block w3-hide w3-hide-large w3-hide-medium w3-top" style="background-color: #EFEBE5; margin-top:20px">
+  <a href="#our-products" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">Our Products</a>
+  <a href="#about" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">About</a>
+  <a href="#pickle-recipes" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">Pickle Recipes</a>
+  <a href="#pickling-peppers" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">Pickling Peppers</a>
+</div>
+
+
+<!-- Hero section -->
   <div class="hero">
     <div class="hero-text">
-      <h1>Made Better Tastes Better.</h1>
-      
+      <h1 class="hero-text-h1">Made Better<br>Tastes Better.</h1>
     </div>
   </div>
 
+<!-- Our Products Section -->
+  <div class="section" id="our-products">
+    <h1>Our Products</h1>
 
+  </div>
 
+<!-- About Section -->
 
+ <div class="section">
+    <h1 id="about">About</h1>
+    <div class="box">
 
+      <div class="clearfix">
+        <h2>The Infamous Pickles</h2>
+        <img
+          class="inline-img"
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80"
+          alt="Fresh ingredients on a kitchen counter"
+        >
+        
+        <p>
+          We believe that great food starts with great ingredients. Every dish on our menu is crafted
+          from locally sourced produce, seasonal vegetables, and proteins raised with care. Our kitchen
+          team works closely with farmers and suppliers who share our commitment to quality, so that
+          every bite you take reflects the effort and pride that goes into growing and preparing real food.
+          When ingredients are treated well from the start, the flavors speak for themselves.
+        </p>
+      </div>
 
-   <!-- Footer -->
-  <footer>
-    <p>&copy; 2026 Made Better. All rights reserved.</p>
-  </footer>
+      <div class="clearfix">
+        <img
+          class="inline-img right"
+          src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80"
+          alt="A chef preparing a dish"
+        >
+        <p>
+          Our chefs bring decades of combined experience to a menu that balances comfort and creativity.
+          We change our offerings with the seasons, so there is always something new to discover — but
+          our classics never go away. Whether you are joining us for a quiet weeknight dinner or a
+          celebration with people you love, we want every visit to feel effortless, warm, and genuinely
+          delicious. That is the standard we hold ourselves to every single day.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+<!-- Footer -->
+<footer class="w3-center w3-padding-32">
+  <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-text-green">w3.css</a></p>
+</footer>
 
 </body>
 </html>

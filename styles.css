@@ -1,15 +1,15 @@
 html {
-    background-color: #EFEBE5;
+    margin: 0;
     padding: 0;
-    max-width: 1066px;
     }
 
-div.bg {
-    height: 100vh;
-    width: 100vw;
-    background-color:#3C4032
+.section {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #3C4032;
     }
-
+ /* --- Fonts & Typography --- */
 @font-face {
     font-family: 'Questa';
     src: url('https://use.typekit.net/khh3gmb.css') format('woff2');
@@ -23,121 +23,209 @@ div.bg {
     font-weight: 400;
     font-style: normal;
     }
+@font-face {
+    font-family: 'adorn-slab-serif';
+    src: url('https://use.typekit.net/khh3gmb.css') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    }
 body {
-  font-family: 'Questa', serif;
-  font-size: 16px;
-  color: #EFEBE5;
-  background-color: #3C4032; /* this is creating a weird green block in the footer--WHY?*/
+  background-color: #3C4032;
   margin: 0;
   padding: 0;
+  width: 100%;
+    }
+h1{
+    font-family: 'adorn-slab-serif', monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: adjust(96px);
+    color: #EFEBE5;
+    text-align: center;
+    padding: 20px 5px 20px 5px;
+    }
+h2{
+    font-family: 'questa', serif;
+    font-weight: 200;
+    font-style: normal;
+    color:#4C5745;
+    font-size: adjust (36px);
+    line-height: 1.4;
+    margin-top: 20px;
+    }
+p{
+    font-family: 'aesthet-nova', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color:#4C5745;
+    font-size: adjust(18px);
+    line-height: 1.6;
 }
 
+/* --- Colors --- */
+
+.light-beige {
+        color: #EFEBE5;
+    }
+.brown-green {
+    color: #3C4032
+}
+
+.dark-green {
+        color: #4C5745;
+    }
+
+.medium-green {
+        color: #8B9881;
+    }
  /* --- Hero section --- */
-    .hero {
+.hero {
     height: 100vh;
     width: 100vw;
-      background-image: url(images/pickles-bg-desat.png);
-      background-size: cover;
-      background-position: center, center;
-      background-repeat: no-repeat;
-      min-height: 480px;
-      display: flex;
-      align-items: center;
+    background-image: url(images/pickles-bg-desat.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 480px;
+    display: flex;    
+    align-items: center;
+    padding-top: 100px;
     }
-
+ .hero-text {
+    margin: 10vh 0 0 20vw;
+    padding: 0px;
+    width: 100%;
+    }
+ @media (max-width: 600px) {
     .hero-text {
-      min-width: 800px;
-      margin: 10vh 0 0 40vw;
-      padding: 0px;
-      width: 100%;
-    }
-
-    .hero-text h1 {
-      font-size: 84px;
-      color: #EFEBE5;
-      max-width: 80%;
-      line-height: 1.2;
-      margin: 0;
-    }
-/* --- Navigation --- */
-nav {
-  background-color: #EFEBE5;
-  padding: 24px 0 150px; 
-}
-
-.logo { position: 20px 0 0 20px;
-        max-width: 400px;
-        height: auto;
-        max-height: 120px;
-        min-width: 40lvw;
-        min-height: 20px;
-       padding: 20px 20px 5px 20px;
-        align: left;
-    }
- 
-nav a {
-font-family: "aesthet-nova", sans-serif;
-font-weight: 400;
-font-style: normal;
-  color: #4C5745;
-  text-decoration: none;
-  font-size: 15px;
-  padding: 10px;
-  position: relative;
-  text-align: left;
-}
- 
-nav a:hover {
-  color: #8B9881;
-}
-.container{
-    display: flex;
-    justify-content: left;
-    align-items: top;
-    flex-wrap: wrap;
-        padding: 5px;
-    background-color: #EFEBE5;
-}
-
- .container1 {
-        display: flex;
-        justify-content: left;
-        align-items: top;
-        padding: 5px;
-        flex-wrap: wrap;
+        min-width: unset;        /* removes the 800px minimum */
+        margin: 20lvw;               /* removes the left push */
+        padding: 20px;           /* adds breathing room on edges */
         }
-.container2 {
-    display: flex;
-    justify-content: left;
-    height: 10vh;
-    padding-top: 20px;
-    padding-left: 5px;
-    padding-right: 5px;
-    box-sizing: border-box;
-    flex-wrap: wrap;
-    align-content: space-evenly;
-    column-gap: min(5vw, 10px);
-    row-gap: min(10vh, 10px);
     }
-.container3 {
-    display: flex;
-    padding-top: 20px;
-    padding-left: 5px;
-    padding-right: 5px;
-    flex-wrap: nowrap;
-    align-content: space-evenly;
-    column-gap: min(5vw, 5px);
-    row-gap: min(10vh, 5px);
+.hero-text-h1 {
+    font-size: clamp(36px, 6vw, 84px);
+    color: #EFEBE5;
+    max-width: 80%;
+    line-height: 1.2;
+    margin: 0;
+    font-family: 'questa', serif;
+    font-weight: 600;
+    text-align: center;
     }
+
+/* --- Navigation --- */
+.w3-bar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    display: block;
+    }
+nav {
+    background-color: #EFEBE5;
+    padding: 12px 0 0px; 
+    }
+.logo  { 
+    position: 20px 0 0 20px;
+    min-width: 50lvw;
+    max-height: 200px;
+    padding: 20px 100px 5px 20px;
+    Float: left;
+    }
+.w3-bar-item {
+    font-family: "aesthet-nova", sans-serif !important;
+    font-weight: 400;
+    font-style: normal;
+    color: #4C5745;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 10px;
+    position: relative;
+    text-align: left;
+    text-decoration: none;
+    margin-top: 2lvw;
+    }
+.w3-bar-item:hover {
+    color: #8B9881 !important;
+    box-shadow: none !important;
+    background-color: none !important;
+    }
+.w3-btn:hover {
+    color: #8B9881 !important;
+    box-shadow: none !important;
+    background-color: none !important;
+    }
+.w3-button:hover {
+    color: #8B9881 !important;
+    background-color: none !important;
+    }
+.w3-dropdown-hover:first-child,
+.w3-dropdown-click:hover {
+    background-color: none !important;
+    color: #000;
+    }
+.w3-dropdown-hover:hover > .w3-button:first-child,
+.w3-dropdown-click:hover > .w3-button:first-child {
+    background-color: none !important;
+    color: #000;
+    }
+w3-hoverable tbody tr:hover,
+.w3-ul.w3-hoverable li:hover {
+    background-color: none !important;
+    }
+
 .icon{
-    min-height: 5px;
-    max-height: 20px;
+   width: 20px;
+   height: 20px;
+    padding: 10px;
+    margin-top: 2lvw;
+    }
+
+/* --- Page Graphic Elements --- */
+
+
+/* --- About --- */
+
+.box {
+    background-color:#EFEBE5;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.box p{
+    margin-bottom: 20px;
+}
+
+.box p:last-child {
+    margin-bottom: 0;
+}
+
+.inline-img {
+    width: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 6px 16px 8px 0;
+    float: left;
+}
+
+.inline-img.right {
+    float: right;
+    margin: 0 0 8px 16px;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
 }
 
 /* --- Footer --- */
 footer {
-  background-color: #EFEBE5;
-  color: #4C5745;
+  background-color: #EFEBE5 !important;
+  color: #4C5745 !important;
   text-align: center;
   padding: 20px;
   margin-top: 40px;
